@@ -80,6 +80,7 @@ MYTHS = {
     "esd": ("If you don't feel a shock, there's no ESD damage.", "Sensitive parts can be damaged by discharges far too small for you to feel."),
     "class3": ("Class 3 is just Class 2 with more paperwork.", "Class 3 has tighter acceptance criteria for hardware where performance is critical."),
     "refresher": ("Experienced techs don't need refresher training.", "Standards get revised. Recertification keeps everyone working to current requirements."),
+    "gloves": ("Wearing gloves means I don't need a wrist strap.", "Gloves don't ground you. Use the ESD controls your program requires, like a tested wrist strap."),  # 2026-11-29
 }
 
 ASKS = {
@@ -92,6 +93,8 @@ ASKS = {
     "cert": ("Your turn", "Which IPC certification do you hold?", "610, 001, 620, 7711/7721, 600 or 6012?"),
     "inspector": ("Finish the sentence", "The best inspector I ever worked with always...", "Finish it in the comments"),
     "misunderstood": ("Your turn", "What's the most misunderstood requirement in your standard?", "Tell us in the comments"),
+    "thankful": ("Happy Thanksgiving", "What's one thing about your trade you're thankful for?", "Tell us in the comments"),  # 2026-11-26
+    "advice": ("Your turn", "What's the best advice you got as a new tech?", "Tell us in the comments"),  # 2026-11-29
 }
 
 SPOTLIGHTS = {
