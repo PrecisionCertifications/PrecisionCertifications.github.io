@@ -3,7 +3,8 @@ SITE = "precisioncertifications.com"
 
 QUIZ_DATES = ["2026-10-30", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-09",
               "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-17", "2026-11-18",
-              "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-27"]
+              "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-27",
+              "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04"]
 
 # (question, [A, B, C], correct letter, explanation)
 QUIZZES = [
@@ -47,6 +48,16 @@ QUIZZES = [
      "IPC-A-610 is the Acceptability of Electronic Assemblies, the most widely used inspection standard."),
     ("How early can you schedule CIS recertification to avoid a gap?", ["Up to 6 months before expiration", "Only after it expires", "2 weeks before expiration"], "A",
      "Schedule recertification within 6 months before your expiration date to stay current without a gap."),
+    ("In IPC-7711/7721, which part covers repair and modification?", ["IPC-7711", "IPC-7721", "Neither, it's in IPC-A-610"], "B",
+     "IPC-7711 covers rework; IPC-7721 covers repair and modification."),  # 21, 2026-11-30
+    ("What is the main purpose of conformal coating?", ["Protect assemblies from moisture, dust and contaminants", "Make solder joints stronger", "Conduct heat away from the pads"], "A",
+     "Conformal coating protects assemblies from moisture, dust and contaminants."),  # 22
+    ("A disturbed solder joint is usually caused by:", ["Too much flux", "Using a wrist strap", "Movement while the solder cools"], "C",
+     "Movement while the solder cools leaves a disturbed joint."),  # 23
+    ("On a circuit board, what does PTH stand for?", ["Printed trace height", "Plated through-hole", "Primary test hole"], "B",
+     "PTH stands for plated through-hole."),  # 24
+    ("In wire and harness work, what does AWG describe?", ["Insulation color", "Connector type", "Wire size"], "C",
+     "AWG (American Wire Gauge) describes wire size."),  # 25, 2026-12-04
 ]
 
 TIP_DATES = QUIZ_DATES  # 6:30 PM weekdays
@@ -71,6 +82,11 @@ TIPS = [
     ("Segregate nonconforming product", "Tag and separate rejected work right away so it can't slip back into the line."),
     ("Track every expiration date in one place", "List each person, their standard and expiration date, and set a reminder 6 months out."),
     ("Calibrate and verify your tools", "Crimp tools, torque tools and soldering stations drift over time. Keep them on a verification schedule."),
+    ("Keep your bench organized", "Separate tools, parts and paperwork. An organized bench cuts down on mix-ups and FOD."),  # 21, 2026-11-30
+    ("Check shelf life on materials", "Solder paste, flux and coatings have shelf lives and storage conditions. Check the label and follow your process."),
+    ("Let the joint cool undisturbed", "Moving a part while the solder cools can leave a disturbed joint. Hold steady until it sets."),
+    ("Document your rework", "Record what was reworked, how and by whom. Traceability matters when questions come up later."),
+    ("Protect wires from sharp edges", "Route harnesses away from sharp edges and hot surfaces. Use grommets or sleeving where your drawing calls for them."),  # 25, 2026-12-04
 ]
 
 MYTHS = {
@@ -81,6 +97,8 @@ MYTHS = {
     "class3": ("Class 3 is just Class 2 with more paperwork.", "Class 3 has tighter acceptance criteria for hardware where performance is critical."),
     "refresher": ("Experienced techs don't need refresher training.", "Standards get revised. Recertification keeps everyone working to current requirements."),
     "gloves": ("Wearing gloves means I don't need a wrist strap.", "Gloves don't ground you. Use the ESD controls your program requires, like a tested wrist strap."),  # 2026-11-29
+    "hotter": ("A hotter iron gets the job done faster and better.", "Use the temperature and dwell time your process calls for. Too much heat can damage pads and parts."),  # 2026-12-05
+    "recert": ("Recertification is the same as starting from scratch.", "CIS recertification is typically a shorter class than initial certification, built for people already certified."),  # 2026-12-06
 }
 
 ASKS = {
@@ -95,6 +113,11 @@ ASKS = {
     "misunderstood": ("Your turn", "What's the most misunderstood requirement in your standard?", "Tell us in the comments"),
     "thankful": ("Happy Thanksgiving", "What's one thing about your trade you're thankful for?", "Tell us in the comments"),  # 2026-11-26
     "advice": ("Your turn", "What's the best advice you got as a new tech?", "Tell us in the comments"),  # 2026-11-29
+    "firstbuild": ("Your turn", "What was the first board or harness you ever built?", "Tell us in the comments"),  # 2026-12-06
+}
+
+PROMOS = {
+    "audit": "Free certification expiration audit card (promo-audit.jpg)",  # 2026-12-05
 }
 
 SPOTLIGHTS = {
