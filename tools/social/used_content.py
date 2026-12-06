@@ -4,7 +4,8 @@ SITE = "precisioncertifications.com"
 QUIZ_DATES = ["2026-10-30", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-09",
               "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-17", "2026-11-18",
               "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-27",
-              "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04"]
+              "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04",
+              "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11"]
 
 # (question, [A, B, C], correct letter, explanation)
 QUIZZES = [
@@ -58,6 +59,16 @@ QUIZZES = [
      "PTH stands for plated through-hole."),  # 24
     ("In wire and harness work, what does AWG describe?", ["Insulation color", "Connector type", "Wire size"], "C",
      "AWG (American Wire Gauge) describes wire size."),  # 25, 2026-12-04
+    ("What is a solder bridge?", ["Solder joining conductors that should not be connected", "A jumper wire added during rework", "A type of solder alloy"], "A",
+     "A solder bridge is solder joining conductors that should not be connected."),  # 26, 2026-12-07
+    ("In electronics assembly, what does SMT stand for?", ["Standard mounting test", "Surface mount technology", "Solder mask thickness"], "B",
+     "SMT stands for surface mount technology."),  # 27
+    ("What is the main job of solder mask on a printed board?", ["Add strength to components", "Mark component values", "Insulate and protect circuitry and help prevent bridging"], "C",
+     "Solder mask insulates and protects circuitry and helps prevent solder bridges."),  # 28
+    ("In harness work, what is a crimp?", ["A kink in the wire", "A connection made by pressing a contact onto the conductor", "A heat-shrink marker label"], "B",
+     "A crimp is a connection made by pressing a contact onto the conductor."),  # 29
+    ("In manufacturing, what does FOD stand for?", ["Foreign object debris", "Final operation document", "Flux on device"], "A",
+     "FOD stands for foreign object debris."),  # 30, 2026-12-11
 ]
 
 TIP_DATES = QUIZ_DATES  # 6:30 PM weekdays
@@ -87,6 +98,11 @@ TIPS = [
     ("Let the joint cool undisturbed", "Moving a part while the solder cools can leave a disturbed joint. Hold steady until it sets."),
     ("Document your rework", "Record what was reworked, how and by whom. Traceability matters when questions come up later."),
     ("Protect wires from sharp edges", "Route harnesses away from sharp edges and hot surfaces. Use grommets or sleeving where your drawing calls for them."),  # 25, 2026-12-04
+    ("Use the right amount of flux", "Enough to do the job, not a puddle. Follow your process for flux type and cleaning."),  # 26, 2026-12-07
+    ("Handle moisture-sensitive parts with care", "Some parts absorb moisture and can be damaged during reflow. Follow your dry storage and handling rules."),
+    ("Inspect before you cover it up", "Check joints and terminations before sleeving, heat shrink or coating goes on. Covered defects are hard to find."),
+    ("A crimp can look right and still fail", "Use the pull tests and checks your process specifies, and verify after any tool or contact change."),
+    ("Watch for solder wicking", "When tinning stranded wire, keep solder from wicking up under the insulation, where the wire needs to flex."),  # 30, 2026-12-11
 ]
 
 MYTHS = {
@@ -99,6 +115,8 @@ MYTHS = {
     "gloves": ("Wearing gloves means I don't need a wrist strap.", "Gloves don't ground you. Use the ESD controls your program requires, like a tested wrist strap."),  # 2026-11-29
     "hotter": ("A hotter iron gets the job done faster and better.", "Use the temperature and dwell time your process calls for. Too much heat can damage pads and parts."),  # 2026-12-05
     "recert": ("Recertification is the same as starting from scratch.", "CIS recertification is typically a shorter class than initial certification, built for people already certified."),  # 2026-12-06
+    "testpass": ("If it passes electrical test, it meets workmanship requirements.", "Electrical test and visual inspection check different things. An assembly can work today and still have defects."),  # 2026-12-12
+    "inspectorsonly": ("IPC certification is only for inspectors.", "Operators, assemblers, technicians and inspectors can all earn CIS certification to the standards they work to."),  # 2026-12-13
 }
 
 ASKS = {
@@ -114,10 +132,12 @@ ASKS = {
     "thankful": ("Happy Thanksgiving", "What's one thing about your trade you're thankful for?", "Tell us in the comments"),  # 2026-11-26
     "advice": ("Your turn", "What's the best advice you got as a new tech?", "Tell us in the comments"),  # 2026-11-29
     "firstbuild": ("Your turn", "What was the first board or harness you ever built?", "Tell us in the comments"),  # 2026-12-06
+    "focus": ("Your turn", "What's your best trick for staying sharp on a long inspection shift?", "Tell us in the comments"),  # 2026-12-12
 }
 
 PROMOS = {
     "audit": "Free certification expiration audit card (promo-audit.jpg)",  # 2026-12-05
+    "intro-onsite": "Bring certification to your facility: introductory pricing on first on-site class (promo-intro-onsite.jpg)",  # 2026-12-13
 }
 
 SPOTLIGHTS = {
