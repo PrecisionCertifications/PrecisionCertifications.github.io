@@ -5,7 +5,8 @@ QUIZ_DATES = ["2026-10-30", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-0
               "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-17", "2026-11-18",
               "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-27",
               "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04",
-              "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11"]
+              "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11",
+              "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"]
 
 # (question, [A, B, C], correct letter, explanation)
 QUIZZES = [
@@ -69,6 +70,16 @@ QUIZZES = [
      "A crimp is a connection made by pressing a contact onto the conductor."),  # 29
     ("In manufacturing, what does FOD stand for?", ["Foreign object debris", "Final operation document", "Flux on device"], "A",
      "FOD stands for foreign object debris."),  # 30, 2026-12-11
+    ("What commonly causes a grainy, poorly wetted solder joint?", ["Not enough heat during soldering", "Using an ESD mat", "Handling the board by its edges"], "A",
+     "Not enough heat can leave a joint poorly wetted and grainy."),  # 31, 2026-12-14
+    ("In electronics, what does BGA stand for?", ["Board ground assembly", "Bonded gold anchor", "Ball grid array"], "C",
+     "BGA stands for ball grid array."),  # 32
+    ("In an ESD control program, what is an EPA?", ["Electrical power adapter", "ESD protected area", "Emergency parts allocation"], "B",
+     "An EPA is an ESD protected area, where static is controlled so sensitive parts aren't damaged."),  # 33
+    ("Heat shrink tubing on a harness is mainly used to:", ["Measure wire length", "Remove flux residue", "Insulate and protect splices and terminations"], "C",
+     "Heat shrink tubing insulates and protects splices and terminations."),  # 34
+    ("In a solder joint, what is a void?", ["An empty space or cavity inside the solder", "A missing component", "A label on the board"], "A",
+     "A void is an empty space or cavity inside the solder."),  # 35, 2026-12-18
 ]
 
 TIP_DATES = QUIZ_DATES  # 6:30 PM weekdays
@@ -103,6 +114,11 @@ TIPS = [
     ("Inspect before you cover it up", "Check joints and terminations before sleeving, heat shrink or coating goes on. Covered defects are hard to find."),
     ("A crimp can look right and still fail", "Use the pull tests and checks your process specifies, and verify after any tool or contact change."),
     ("Watch for solder wicking", "When tinning stranded wire, keep solder from wicking up under the insulation, where the wire needs to flex."),  # 30, 2026-12-11
+    ("Preheat when the job calls for it", "Heavy parts and large ground planes pull heat away. Use the preheat your process allows instead of cranking up the iron."),  # 31, 2026-12-14
+    ("Keep strands in their natural lay", "After stripping, don't untwist or birdcage the strands before you tin or crimp."),
+    ("Not sure? Flag it and ask", "If you can't make the call, set it aside and get a second look. A question beats a guess."),
+    ("Keep the drawing at the bench", "Work from the current drawing and work instructions, not from memory."),
+    ("Clean before you inspect", "Flux residue and debris can hide defects. Clean per your process before final inspection."),  # 35, 2026-12-18
 ]
 
 MYTHS = {
@@ -117,6 +133,8 @@ MYTHS = {
     "recert": ("Recertification is the same as starting from scratch.", "CIS recertification is typically a shorter class than initial certification, built for people already certified."),  # 2026-12-06
     "testpass": ("If it passes electrical test, it meets workmanship requirements.", "Electrical test and visual inspection check different things. An assembly can work today and still have defects."),  # 2026-12-12
     "inspectorsonly": ("IPC certification is only for inspectors.", "Operators, assemblers, technicians and inspectors can all earn CIS certification to the standards they work to."),  # 2026-12-13
+    "wirecolor": ("Wire color tells you the wire size.", "Color is for identification. Check the wire marking, the drawing or the gauge, not the color."),  # 2026-12-19
+    "bigcompanies": ("Only big companies need IPC certification.", "Shops of any size can certify their people when customers or contracts call for it."),  # 2026-12-20
 }
 
 ASKS = {
@@ -133,6 +151,8 @@ ASKS = {
     "advice": ("Your turn", "What's the best advice you got as a new tech?", "Tell us in the comments"),  # 2026-11-29
     "firstbuild": ("Your turn", "What was the first board or harness you ever built?", "Tell us in the comments"),  # 2026-12-06
     "focus": ("Your turn", "What's your best trick for staying sharp on a long inspection shift?", "Tell us in the comments"),  # 2026-12-12
+    "solderrework": ("This or that", "Building new or doing rework: which do you enjoy more?", "Comment your pick"),  # 2026-12-19
+    "skill2027": ("Your turn", "What's one skill you want to sharpen in 2027?", "Tell us in the comments"),  # 2026-12-20
 }
 
 PROMOS = {
