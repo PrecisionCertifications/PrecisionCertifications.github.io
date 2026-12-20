@@ -6,7 +6,8 @@ QUIZ_DATES = ["2026-10-30", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-0
               "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-27",
               "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04",
               "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11",
-              "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"]
+              "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18",
+              "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
 
 # (question, [A, B, C], correct letter, explanation)
 QUIZZES = [
@@ -80,6 +81,14 @@ QUIZZES = [
      "Heat shrink tubing insulates and protects splices and terminations."),  # 34
     ("In a solder joint, what is a void?", ["An empty space or cavity inside the solder", "A missing component", "A label on the board"], "A",
      "A void is an empty space or cavity inside the solder."),  # 35, 2026-12-18
+    ("In harness work, what is a splice?", ["A connector housing", "A connection joining two or more conductors", "A wire marker label"], "B",
+     "A splice is a connection joining two or more conductors."),  # 36, 2026-12-21
+    ("What is a 'tombstoned' component?", ["A part marked obsolete", "A part glued upside down", "A chip component standing up on one end"], "C",
+     "A tombstoned component is a chip part that has lifted and stands up on one end."),  # 37
+    ("What is dewetting?", ["Solder that coated a surface, then pulled back into irregular mounds", "Solder that never touched the surface", "Moisture trapped under conformal coating"], "A",
+     "Dewetting is when solder coats a surface, then pulls back into irregular mounds."),  # 38
+    ("What is a fiducial mark on a board used for?", ["Showing the board revision", "An optical alignment reference for assembly equipment", "A grounding point for ESD"], "B",
+     "A fiducial is an optical alignment reference for assembly equipment."),  # 39, 2026-12-24 (answer revealed 2026-12-28)
 ]
 
 TIP_DATES = QUIZ_DATES  # 6:30 PM weekdays
@@ -119,6 +128,10 @@ TIPS = [
     ("Not sure? Flag it and ask", "If you can't make the call, set it aside and get a second look. A question beats a guess."),
     ("Keep the drawing at the bench", "Work from the current drawing and work instructions, not from memory."),
     ("Clean before you inspect", "Flux residue and debris can hide defects. Clean per your process before final inspection."),  # 35, 2026-12-18
+    ("Damp sponge, not a soaked one", "A soaking-wet sponge cools and shocks the tip. Wring it out, or use brass wool if your process allows."),  # 36, 2026-12-21
+    ("Strip to the right length", "Too short and the contact won't seat on the conductor. Too long and bare wire is exposed. Follow the specified strip length."),  # 37
+    ("Form leads, don't kink them", "Use proper lead-forming tools and keep bends away from the component body as your standard requires."),  # 38
+    ("Clean up before the break", "Before a shutdown, store parts in ESD-safe packaging, cover materials and power down irons. Restart is easier at a clean bench."),  # 39, 2026-12-24
 ]
 
 MYTHS = {
@@ -135,6 +148,8 @@ MYTHS = {
     "inspectorsonly": ("IPC certification is only for inspectors.", "Operators, assemblers, technicians and inspectors can all earn CIS certification to the standards they work to."),  # 2026-12-13
     "wirecolor": ("Wire color tells you the wire size.", "Color is for identification. Check the wire marking, the drawing or the gauge, not the color."),  # 2026-12-19
     "bigcompanies": ("Only big companies need IPC certification.", "Shops of any size can certify their people when customers or contracts call for it."),  # 2026-12-20
+    "noclean": ("No-clean flux means you never have to clean.", "No-clean residue can often stay, but your customer or process may still require cleaning, such as before conformal coating."),  # 2026-12-25
+    "610vs001": ("IPC-A-610 and J-STD-001 are the same thing.", "J-STD-001 sets requirements for building soldered assemblies. IPC-A-610 is the acceptability standard used to inspect them. They work together."),  # 2026-12-27
 }
 
 ASKS = {
@@ -153,11 +168,15 @@ ASKS = {
     "focus": ("Your turn", "What's your best trick for staying sharp on a long inspection shift?", "Tell us in the comments"),  # 2026-12-12
     "solderrework": ("This or that", "Building new or doing rework: which do you enjoy more?", "Comment your pick"),  # 2026-12-19
     "skill2027": ("Your turn", "What's one skill you want to sharpen in 2027?", "Tell us in the comments"),  # 2026-12-20
+    "christmas": ("Merry Christmas", "Working through the holidays or enjoying the shutdown?", "Tell us in the comments"),  # 2026-12-25
+    "win2026": ("Your turn", "What was your team's biggest win of 2026?", "Tell us in the comments"),  # 2026-12-26
+    "hotair": ("This or that", "SMT rework: hot air or soldering iron first?", "Comment your pick"),  # 2026-12-27
 }
 
 PROMOS = {
     "audit": "Free certification expiration audit card (promo-audit.jpg)",  # 2026-12-05
     "intro-onsite": "Bring certification to your facility: introductory pricing on first on-site class (promo-intro-onsite.jpg)",  # 2026-12-13
+    "audit-2027": "Plan for 2027: free expiration audit + introductory pricing (promo-audit-2027.jpg)",  # 2026-12-26
 }
 
 SPOTLIGHTS = {
