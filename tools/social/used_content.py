@@ -7,7 +7,8 @@ QUIZ_DATES = ["2026-10-30", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-0
               "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04",
               "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11",
               "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18",
-              "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+              "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24",
+              "2026-12-28", "2026-12-29", "2026-12-30", "2026-12-31", "2027-01-01"]
 
 # (question, [A, B, C], correct letter, explanation)
 QUIZZES = [
@@ -89,6 +90,16 @@ QUIZZES = [
      "Dewetting is when solder coats a surface, then pulls back into irregular mounds."),  # 38
     ("What is a fiducial mark on a board used for?", ["Showing the board revision", "An optical alignment reference for assembly equipment", "A grounding point for ESD"], "B",
      "A fiducial is an optical alignment reference for assembly equipment."),  # 39, 2026-12-24 (answer revealed 2026-12-28)
+    ("What does PCB stand for?", ["Printed circuit board", "Power control box", "Primary component base"], "A",
+     "PCB stands for printed circuit board."),  # 40, 2026-12-28
+    ("Why does an ESD wrist strap cord have a built-in resistor?", ["To speed up the discharge", "To limit current for the wearer's safety", "To measure humidity at the bench"], "B",
+     "The resistor limits current so the wearer is protected."),  # 41
+    ("On an open-barrel crimp, what is the bellmouth?", ["A small flare at the end of the crimp barrel", "A type of connector housing", "A bent contact pin"], "A",
+     "The bellmouth is a small flare at the end of the crimp barrel that helps protect the strands."),  # 42
+    ("What is a lifted pad?", ["A pad separated from the board's base material", "A raised component label", "A pad with extra solder"], "A",
+     "A lifted pad has separated from the board's base material."),  # 43
+    ("In IPC-A-610, a Target condition is:", ["The minimum acceptable condition", "A close-to-perfect, preferred condition", "A defect that needs rework"], "B",
+     "Target is a close-to-perfect, preferred condition. It's desirable but not always required."),  # 44, 2027-01-01 (answer revealed 2027-01-04)
 ]
 
 TIP_DATES = QUIZ_DATES  # 6:30 PM weekdays
@@ -132,6 +143,11 @@ TIPS = [
     ("Strip to the right length", "Too short and the contact won't seat on the conductor. Too long and bare wire is exposed. Follow the specified strip length."),  # 37
     ("Form leads, don't kink them", "Use proper lead-forming tools and keep bends away from the component body as your standard requires."),  # 38
     ("Clean up before the break", "Before a shutdown, store parts in ESD-safe packaging, cover materials and power down irons. Restart is easier at a clean bench."),  # 39, 2026-12-24
+    ("Replace worn iron tips", "A pitted or dewetted tip won't transfer heat well. Replace it instead of turning up the temperature."),  # 40, 2026-12-28
+    ("Check your mat's ground", "An ESD mat only works when it's connected to ground. Check the cord and connections as your ESD program requires."),  # 41
+    ("Label work in progress", "Mark partial builds so the next shift knows exactly where you stopped and what's left."),  # 42
+    ("Clean your optics", "Dirty lenses and weak lights hide defects. Clean magnifiers and replace failing lights before the next shift."),  # 43
+    ("Keep hand tools in shape", "Bent tweezers and dull cutters damage leads and parts. Replace worn hand tools instead of working around them."),  # 44, 2027-01-01
 ]
 
 MYTHS = {
@@ -150,6 +166,8 @@ MYTHS = {
     "bigcompanies": ("Only big companies need IPC certification.", "Shops of any size can certify their people when customers or contracts call for it."),  # 2026-12-20
     "noclean": ("No-clean flux means you never have to clean.", "No-clean residue can often stay, but your customer or process may still require cleaning, such as before conformal coating."),  # 2026-12-25
     "610vs001": ("IPC-A-610 and J-STD-001 are the same thing.", "J-STD-001 sets requirements for building soldered assemblies. IPC-A-610 is the acceptability standard used to inspect them. They work together."),  # 2026-12-27
+    "strapsleeve": ("A wrist strap works fine worn over your sleeve.", "The strap needs snug contact with your skin to drain static. Wear it against bare skin and test it every shift."),  # 2027-01-02
+    "rework": ("Rework is just soldering, so anyone can do it.", "Rework and repair use specific methods, like those in IPC-7711/7721, to avoid damaging boards and parts."),  # 2027-01-03
 }
 
 ASKS = {
@@ -171,6 +189,7 @@ ASKS = {
     "christmas": ("Merry Christmas", "Working through the holidays or enjoying the shutdown?", "Tell us in the comments"),  # 2026-12-25
     "win2026": ("Your turn", "What was your team's biggest win of 2026?", "Tell us in the comments"),  # 2026-12-26
     "hotair": ("This or that", "SMT rework: hot air or soldering iron first?", "Comment your pick"),  # 2026-12-27
+    "shift": ("This or that", "Day shift or night shift: which do you prefer?", "Comment your pick"),  # 2027-01-02
 }
 
 PROMOS = {
@@ -178,6 +197,7 @@ PROMOS = {
     "intro-onsite": "Bring certification to your facility: introductory pricing on first on-site class (promo-intro-onsite.jpg)",  # 2026-12-13
     "audit-2027": "Plan for 2027: free expiration audit + introductory pricing (promo-audit-2027.jpg)",  # 2026-12-26
 }
+SPOTLIGHTS_USED = {"7711": "course-7711.jpg, 2027-01-03"}
 
 SPOTLIGHTS = {
     "jstd001": ("IPC J-STD-001", "ipc-j-std-001", "Requirements for soldered electrical and electronic assemblies",
